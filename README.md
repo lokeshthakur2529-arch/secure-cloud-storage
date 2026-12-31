@@ -1,3 +1,3 @@
 
 # secure-cloud-storage
-Secure Cloud Storage System using File Splitting and Encryption
+Secure Cloud Storage System using File Splitting and Encryption and decryption. 
